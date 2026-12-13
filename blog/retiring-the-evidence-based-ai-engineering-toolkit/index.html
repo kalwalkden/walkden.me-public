@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why I&#39;m retiring the Evidence-Based AI Engineering Toolkit</title>
+  <meta name="description" content="The models have gotten good enough that I can skip much of the process I built for them. I get the best results when I work out what I want to accomplish and how I&#39;ll know it worked.">
+  <link rel="canonical" href="https://walkden.me/blog/retiring-the-evidence-based-ai-engineering-toolkit/">
+  <link rel="alternate" type="application/rss+xml" title="Kal Walkden / Writing" href="https://walkden.me/feed.xml">
+  <link rel="icon" href="/assets/favicon-kw.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  
+  
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-13T06:00:00.000Z">
+  
+  <meta property="og:title" content="Why I&#39;m retiring the Evidence-Based AI Engineering Toolkit">
+  <meta property="og:description" content="The models have gotten good enough that I can skip much of the process I built for them. I get the best results when I work out what I want to accomplish and how I&#39;ll know it worked.">
+  <meta property="og:url" content="https://walkden.me/blog/retiring-the-evidence-based-ai-engineering-toolkit/">
+  <meta property="og:image" content="https://walkden.me/assets/social-kw.png">
+  <meta property="og:image:alt" content="Kal Walkden — Technology &amp; Product Executive.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why I&#39;m retiring the Evidence-Based AI Engineering Toolkit">
+  <meta name="twitter:description" content="The models have gotten good enough that I can skip much of the process I built for them. I get the best results when I work out what I want to accomplish and how I&#39;ll know it worked.">
+  <meta name="twitter:image" content="https://walkden.me/assets/social-kw.png">
+  <meta name="twitter:image:alt" content="Kal Walkden — Technology &amp; Product Executive.">
+  <script defer src="/assets/analytics.js" data-measurement-id="G-NY89RFFJFC" data-production-origin="https://walkden.me"></script>
+  
+</head>
+<body>
+  <div class="shell">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="/#home">Kal Walkden<span class="brand-dot" aria-hidden="true">.</span></a>
+  <nav aria-label="Main navigation">
+    
+      <a href="/#home">Home</a>
+    
+      <a href="/#how-i-help">How I Help</a>
+    
+      <a href="/#selected-work">Selected Work</a>
+    
+      <a href="/#about">About</a>
+    
+      <a href="/blog/">Writing</a>
+    
+      <a href="/#contact">Contact</a>
+    
+  </nav>
+</header>
+
+    <main id="main" tabindex="-1">
+      
+      <div class="article-layout">
+  <article class="reading">
+    <h1>Why I&#39;m retiring the Evidence-Based AI Engineering Toolkit</h1>
+    <p class="article-date"><time datetime="2026-12-13">December 13, 2026</time></p>
+    <p class="article-lead">The models have gotten good enough that I can skip much of the process I built for them. I get the best results when I work out what I want to accomplish and how I&#39;ll know it worked.</p>
+    <p>In October, I <a href="/blog/the-code-repository-as-working-memory/">wrote an article</a> explaining why I built the Evidence-Based AI Engineering Toolkit.</p>
+<p>In December, I added an uninstall script.</p>
+<p>I'm retiring the <a href="https://github.com/kalwalkden/evidence-based-ai-engineering">toolkit</a>. It did what I built it to do. I just didn't expect the models to improve enough for me to retire it by December.</p>
+<h2>What changed?</h2>
+<p>Six months ago, the models I was using needed quite a bit of help making changes to an existing application. I built the toolkit to break a feature down into tasks, write a detailed specification for each task, and independently review the work against what we'd agreed to do.</p>
+<p>Today I can tell an agent what I want to accomplish, what I don't want it to screw up, and how I'll check its work. I'm amazed at how well it can find its way around a codebase, figure out which parts of the application need to change, and make those changes using the conventions already in place.</p>
+<p>I still want a record of important decisions. My memory hasn't improved at anywhere near the same rate.</p>
+<p>Right now, I get the best results when I spend my time on two questions before the agent starts writing code.</p>
+<ol>
+<li>What am I trying to accomplish, and what needs to keep working the way it does today?</li>
+<li>How am I going to verify that I got what I wanted?</li>
+</ol>
+<p>What's interesting to me is how often trying to answer the second question changes my answer to the first.</p>
+<h2>Didn't we already approve that?</h2>
+<p>During a walkthrough of a <a href="/blog/good-automation-doesnt-eliminate-human-decisions/">procurement process we were automating</a>, the people doing the work asked to review the approved items before moving them on to the next step.</p>
+<p>I should push back on this, right? We're trying to automate a process and they want to add a manual step. What exactly are we approving again?</p>
+<p>It turned out there were two different decisions being made. Should we approve an individual purchase? Are we ready to move this group of approved purchases forward?</p>
+<p>Consider how easy it would be to write a perfectly good automated test for the wrong behavior. Approve the last item in a group, verify that the group moves on to the next step, and we're done.</p>
+<p>Now try this with the people who asked for the review. Give them a group of ten approved items and ask them to hold the whole thing until tomorrow.</p>
+<p>Can they?</p>
+<p>I'd want to verify that all ten items stay approved, nothing moves forward overnight, and the person who comes in tomorrow can see what's waiting and decide when to release it.</p>
+<p>I can get an LLM to write either test and the code to pass it.</p>
+<p>Now I can give the agent a much better description of my intent.</p>
+<blockquote>
+<p>Automate the collection and tracking of approvals. Leave the decision about when to release the group with the person responsible for it.</p>
+</blockquote>
+<h2>The most human part of the work</h2>
+<p>It takes some creativity to consider that adding a manual step might improve an automated process. It takes systems thinking to understand how a perfectly reasonable decision about one item affects the people responsible for the whole group. And it takes a little humility to shut up long enough to find out why somebody wants to do something you think is a bad idea.</p>
+<p>Those of you who worked with me early in my career can stop laughing now.</p>
+<p>I think defining intent and deciding how to verify the outcome are the most human parts of working with an LLM. Both draw on our curiosity, empathy, experience, and judgment.</p>
+<p>An LLM can suggest a dozen reasons somebody might want that review. It might even come up with a few I hadn't thought of. Where I think LLMs fall short is in figuring out which of those reasons matters to these particular people, how much weight to give it, and what to do when somebody else has an equally good reason to eliminate the review. I doubt they'll ever be particularly good at that.</p>
+<p>Before you ask an agent to make a change, try walking through how you'll verify it with the person who'll use it. If you disagree about what should happen to those ten purchases tomorrow morning, you've just saved yourself the trouble of building a very well-tested version of the wrong application.</p>
+<p>Some changes still warrant a detailed specification, code written by hand, a second set of human eyes, and considerably more testing than I'd leave to an agent. If the toolkit is working for you, I'll continue to support it as long as there's interest.</p>
+<p>As for my ability to predict the future of AI, I'd refer you to the first two paragraphs of this article.</p>
+<p>I expect we'll have just enough time to get comfortable working this way before we all have to learn how to work within yet another paradigm.</p>
+<p>If I build a toolkit for that one, I'll start with the uninstall script.</p>
+
+    <p class="back-link"><a class="text-link" href="/blog/">Back to Writing</a></p>
+  </article>
+</div>
+
+    </main>
+    <footer class="site-footer">
+  <span>&copy; 2026 Kal Walkden</span>
+  <span>Technology &amp; Product Executive</span>
+</footer>
+
+  </div>
+</body>
+</html>
