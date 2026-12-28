@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://walkden.me/</loc></url>
+
 <url><loc>https://walkden.me/blog/</loc></url>
+
+<url><loc>https://walkden.me/blog/page/2/</loc></url>
+
+<url><loc>https://walkden.me/blog/page/3/</loc></url>
+
+<url><loc>https://walkden.me/blog/page/4/</loc></url>
+
+
+<url><loc>https://walkden.me/blog/ai-and-the-agile-constraint/</loc></url>
 
 <url><loc>https://walkden.me/blog/retiring-the-evidence-based-ai-engineering-toolkit/</loc></url>
 

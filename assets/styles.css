@@ -116,3 +116,16 @@ nav a:hover{color:var(--gold-accent)}
 .work-logo{display:flex;align-items:center;justify-content:center;width:88px;height:60px;padding:8px;background:#fff;border-radius:4px}
 .work-logo img{width:100%;height:100%;object-fit:contain}
 .work-heading h3{min-width:0}
+
+.writing-index .with-preview{display:grid;grid-template-columns:minmax(0,1fr) 30%;column-gap:28px;position:relative}
+.article-preview{grid-column:2;grid-row:1/4;place-self:start center;width:auto;max-height:180px;border:1px solid var(--line);padding:4px;border-radius:5px;background:var(--page-bg)}
+.with-preview .article-list-title a::after{content:"";position:absolute;inset:0}
+.with-preview:hover .article-list-title a{text-decoration:underline;text-underline-offset:5px}
+.writing-pages{justify-content:center;gap:4px;border-top:1px solid var(--line);padding-top:24px}
+.writing-pages a{justify-content:center;min-width:44px;padding:0 8px;font-size:15px;text-transform:none;letter-spacing:0}
+.writing-pages a[aria-current]{background:var(--heading-color);color:var(--page-bg);border-radius:50%}
+@media(max-width:640px){
+  .writing-index .with-preview{display:block}
+  .article-preview{max-height:240px;margin-bottom:18px}
+  .writing-pages a[rel]{flex:1 0 100%}
+}
